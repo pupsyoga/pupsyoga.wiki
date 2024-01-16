@@ -11,11 +11,10 @@ Yoga pose puppy at Pups Yoga is suitable for all yoga levels as their sessions c
 You can join them for Private Events - Pups Yoga if you want the paw-fect event such as corporates to birthdays and more.
 
 Your Puppy yoga Session Highlights:
-
-    Led by experienced yoga instructors
-    Beginner-friendly poses for all levels
-    Gentle movements to promote relaxation and flexibility
-    Lots and lots of puppies to play with!
+Led by experienced yoga instructors
+Beginner-friendly poses for all levels
+Gentle movements to promote relaxation and flexibility
+Lots and lots of puppies to play with!
 
 If you are thinking where do Pups Yoga get the pups from and how old are they? Rest assured all their pups come from trusted breeders that they work very closely with. They run thorough background checks on all their breeders to ensure they are ethically bred and come from a caring, loving home. All pups ages range from 8-14 weeks dependent on breed and size. So super cute, well looked after, and most importantly, ready for some cuddles!
 
